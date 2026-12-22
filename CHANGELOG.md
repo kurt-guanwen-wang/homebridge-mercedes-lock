@@ -1,3 +1,9 @@
+## [1.3.2](https://github.com/kurt-guanwen-wang/homebridge-mercedes-lock/compare/v1.3.1...v1.3.2) (2026-12-22)
+
+### Bug Fixes
+
+* **deps:** update dev dependencies ([35b956f](https://github.com/kurt-guanwen-wang/homebridge-mercedes-lock/commit/35b956f40c3c9535680a235c4b260cc278ed3f8f))
+
 ## [1.3.1](https://github.com/kurt-guanwen-wang/homebridge-mercedes-lock/compare/v1.3.0...v1.3.1) (2026-10-15)
 
 
